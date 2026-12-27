@@ -1,0 +1,27 @@
+<!doctype html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width,initial-scale=1,viewport-fit=cover">
+<meta name="theme-color" content="#08051a">
+<title>Midnight Sunflowers</title>
+<style>
+*{box-sizing:border-box}
+html,body{width:100%;height:100%;margin:0;overflow:hidden;background:#08051a;color:#fff1dc}
+canvas{position:fixed;inset:0;width:100%;height:100%;touch-action:none;user-select:none;cursor:pointer}
+#status{position:fixed;inset:auto 0 8%;font:italic 22px Georgia,serif;text-align:center;pointer-events:none;text-shadow:0 1px 8px #240431}
+</style>
+</head>
+<body>
+<canvas id="art" role="img" aria-label="Follow the blue butterfly through a moonlit garden of sunflowers. Thousands of sunflowers form a smiling portrait beneath a heart of light. Tap to toggle sound. Drag horizontally to scrub, vertically to zoom. Press Space to pause, R to replay, or O to choose another portrait."></canvas>
+<div id="status" role="status">Growing sunflowers…</div>
+<audio id="song" src="strings.m4a" loop preload="auto"></audio>
+<input type="file" id="choose" accept="image/jpeg,image/png,image/webp" hidden>
+<script src="botany.js"></script>
+<script src="garden.js"></script>
+<script src="portrait.js"></script>
+<script src="blooms.js"></script>
+<script src="textures.js"></script>
+<script src="main.js"></script>
+</body>
+</html>

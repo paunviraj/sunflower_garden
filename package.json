@@ -1,0 +1,9 @@
+{
+  "name": "midnight-sunflowers",
+  "private": true,
+  "version": "1.0.0",
+  "description": "An animated sunflower portrait in Canvas 2D",
+  "scripts": { "render": "node export.cjs" },
+  "engines": {"node": ">=20"},
+  "dependencies": {"@napi-rs/canvas": "0.1.100"}
+}
